@@ -1,0 +1,105 @@
+type: edu
+custom_name: Stolen cards & suspicious IPs
+files:
+  - name: src/antifraud/AntiFraudApplication.java
+    visible: true
+    learner_created: false
+  - name: src/resources/application.properties
+    visible: true
+    learner_created: false
+  - name: build.gradle
+    visible: true
+    learner_created: false
+  - name: test/AntiFraudTest.java
+    visible: true
+    learner_created: false
+  - name: src/antifraud/dto/UserResponse.java
+    visible: true
+    learner_created: true
+  - name: src/antifraud/controller/TransactionController.java
+    visible: true
+    learner_created: true
+  - name: src/antifraud/dto/ChangeRoleRequest.java
+    visible: true
+    learner_created: true
+  - name: src/antifraud/mapper/AppUserMapper.java
+    visible: true
+    learner_created: true
+  - name: src/antifraud/entity/Role.java
+    visible: true
+    learner_created: true
+  - name: src/generated/antifraud/mapper/AppUserMapperImpl.java
+    visible: true
+    learner_created: true
+  - name: src/antifraud/dto/UserRequest.java
+    visible: true
+    learner_created: true
+  - name: src/antifraud/dto/LockRequest.java
+    visible: true
+    learner_created: true
+  - name: src/antifraud/entity/AppUser.java
+    visible: true
+    learner_created: true
+  - name: src/antifraud/controller/AuthController.java
+    visible: true
+    learner_created: true
+  - name: src/antifraud/dto/Transaction.java
+    visible: true
+    learner_created: true
+  - name: src/antifraud/configuration/SecurityConfiguration.java
+    visible: true
+    learner_created: true
+  - name: src/antifraud/dto/TransactionResponse.java
+    visible: true
+    learner_created: true
+  - name: src/antifraud/service/AppUserDetailsService.java
+    visible: true
+    learner_created: true
+  - name: src/antifraud/configuration/RestAuthenticationEntryPoint.java
+    visible: true
+    learner_created: true
+  - name: src/antifraud/repository/AppUserRepository.java
+    visible: true
+    learner_created: true
+  - name: src/antifraud/dto/DeleteResponse.java
+    visible: true
+    learner_created: true
+  - name: src/antifraud/dto/StolenCardResponse.java
+    visible: true
+    learner_created: true
+  - name: src/antifraud/entity/SuspiciousIp.java
+    visible: true
+    learner_created: true
+  - name: src/antifraud/entity/StolenCard.java
+    visible: true
+    learner_created: true
+  - name: src/antifraud/repository/SuspiciousIpRepository.java
+    visible: true
+    learner_created: true
+  - name: src/antifraud/dto/StolenCardRequest.java
+    visible: true
+    learner_created: true
+  - name: src/antifraud/repository/StolenCardRepository.java
+    visible: true
+    learner_created: true
+  - name: src/antifraud/service/AntifraudService.java
+    visible: true
+    learner_created: true
+  - name: src/antifraud/dto/SuspiciousIpRequest.java
+    visible: true
+    learner_created: true
+  - name: src/antifraud/dto/SuspiciousIpResponse.java
+    visible: true
+    learner_created: true
+  - name: src/antifraud/dto/StatusResponse.java
+    visible: true
+    learner_created: true
+  - name: src/antifraud/controller/BlacklistController.java
+    visible: true
+    learner_created: true
+feedback_link: https://hyperskill.org/projects/232/stages/1164/implement#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Mon, 21 Dec 2026 20:51:52 UTC"
+record: -1
